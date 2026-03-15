@@ -1,0 +1,27 @@
+[submodule "server"]
+	path = server
+	url = git@gihub.com:ferreirointz/saloon_aplicacao
+[submodule "modelos/md1"]
+	path = modelos/md1
+	url = git@gihub.com:ferreirointz/saloon_model-1
+[submodule "modelos/md2"]
+	path = modelos/md2
+	url = git@gihub.com:ferreirointz/saloon_model-2
+[submodule "modelos/md3"]
+	path = modelos/md3
+	url = git@gihub.com:ferreirointz/saloon_model-3
+[submodule "modelos/md4"]
+	path = modelos/md4
+	url = git@gihub.com:ferreirointz/saloon_model-4
+[submodule "modelos/md5"]
+	path = modelos/md5
+	url = git@gihub.com:ferreirointz/saloon_model-5
+[submodule "landing_page"]
+	path = landing_page
+	url = git@gihub.com:ferreirointz/Click-Presenca-Web-Site
+[submodule "adm/dashboard"]
+	path = adm/dashboard
+	url = git@gihub.com:ferreirointz/saloon_dashboard
+[submodule "adm/pg_agendamentos"]
+	path = adm/pg_agendamentos
+	url = git@gihub.com:ferreirointz/saloon_agendamentos
